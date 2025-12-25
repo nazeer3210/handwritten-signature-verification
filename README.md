@@ -1,4 +1,4 @@
-\# Handwritten Signature Verification
+# Handwritten Signature Verification
 
 
 
@@ -14,7 +14,7 @@ The project demonstrates practical application of \*\*Convolutional Neural Netwo
 
 
 
-\## Problem Statement
+## Problem Statement
 
 
 
@@ -30,17 +30,17 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\## Dataset
+## Dataset
 
 
 
-\- Handwritten signature images categorized into:
+- Handwritten signature images categorized into:
 
 &nbsp; - Genuine signatures
 
 &nbsp; - Forged signatures
 
-\- Images were preprocessed to ensure consistency in:
+- Images were preprocessed to ensure consistency in:
 
 &nbsp; - Size
 
@@ -54,11 +54,11 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
-\### Programming \& Environment
+### Programming \& Environment
 
 \- Python
 
@@ -66,7 +66,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\### Deep Learning \& AI
+### Deep Learning \& AI
 
 \- TensorFlow
 
@@ -76,7 +76,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\### Image Processing
+### Image Processing
 
 \- OpenCV
 
@@ -84,7 +84,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\### Visualization
+### Visualization
 
 \- Matplotlib
 
@@ -94,7 +94,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\## Model Architecture
+## Model Architecture
 
 
 
@@ -114,7 +114,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\## Methodology
+## Methodology
 
 
 
@@ -136,7 +136,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\## Results
+## Results
 
 
 
@@ -152,7 +152,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\## Key Learnings
+## Key Learnings
 
 
 
@@ -170,7 +170,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\## Future Improvements
+## Future Improvements
 
 
 
@@ -188,7 +188,7 @@ This project aims to automate signature verification by training a deep learning
 
 
 
-\## Project Context
+## Project Context
 
 
 
